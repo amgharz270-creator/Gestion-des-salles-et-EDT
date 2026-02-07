@@ -1,0 +1,26 @@
+/* Bouton icône menu (haut gauche) */
+.menu-toggle{position:fixed;top:15px;left:15px;z-index:1100;cursor:pointer;font-size:28px;color:var(--accent);background:rgba(11,31,45,.7);border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center;transition:background .3s;}
+.menu-toggle:hover{background:rgba(11,31,45,.9);}
+
+/* Bouton close flottant */
+.close-btn{position:fixed;top:20px;right:20px;z-index:1200;font-size:28px;color:#fff;background:none;border:none;cursor:pointer;transition:transform .2s;}
+.close-btn:hover{transform:scale(1.2);}
+
+/* Menu latéral */
+.side-nav{position:fixed;top:0;left:-260px;width:260px;height:100%;background:rgba(11,31,45,.95);backdrop-filter:blur(10px);transition:left .3s ease;z-index:1000;display:flex;flex-direction:column;padding:60px 0;}
+.side-nav.open{left:0;}
+
+/* Liste espacée */
+.nav-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:24px;}
+.nav-list a,.nav-list button{display:flex;align-items:center;gap:18px;padding:16px 24px;border-radius:12px;color:#fff;background:none;border:none;cursor:pointer;font-size:16px;font-weight:500;transition:background .3s;}
+.nav-list a:hover,.nav-list button:hover{background:rgba(255,255,255,.15);}
+.nav-list span{font-size:24px;}
+.nav-list a{text-decoration:none;color:inherit;}
+.nav-list button{text-align:left;width:100%;}
+.nav-list .badge{
+    margin-left:auto;padding:4px 10px;
+    background:#ff4757;color:#fff;
+    font-size:12px;font-weight:600;
+    border-radius:12px;
+}
+.nav-footer{padding:20px;border-top:1px solid rgba(255,255,255,.1);text-align:center;}
